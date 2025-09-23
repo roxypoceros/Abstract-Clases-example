@@ -23,7 +23,12 @@ public class Test {
         Circle circle = new Circle(9.5);
         circle.printArea();
         
-        
+        /**
+         *      Sample of output
+         * 
+         *      The area of the rectangle is: 206.0
+                  The area of the Circle is: 283.5294
+         */
         
         
     }
