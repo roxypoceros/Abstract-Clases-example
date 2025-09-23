@@ -32,7 +32,7 @@ public class Rectangle implements IFigure {
     }    
     
     @Override
-    void printArea(){
+    public void printArea(){
         System.out.println("The area of the rectangle is: " + this.calculateArea());
     }
 }
